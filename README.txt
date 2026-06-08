@@ -15,7 +15,7 @@ credit-project/
 
 How To Run
 1. Clone the repo
-git clone https://github.com/your-username/credit-project.git
+git clone https://github.com/nilsgrahn/credit-project.git
 cd credit-project
 2. Create and activate a conda environment
 conda create -n credit-project python=3.11
